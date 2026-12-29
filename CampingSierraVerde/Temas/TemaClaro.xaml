@@ -1,0 +1,32 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- Colores del Hito 1. El color nunca va solo (RNF-05). -->
+    <SolidColorBrush x:Key="BrushCorporativo" Color="#1F3A5F"/>
+    <SolidColorBrush x:Key="BrushAcento" Color="#1F3A5F"/>
+    <SolidColorBrush x:Key="BrushPrincipal" Color="#009E0F"/>
+    <SolidColorBrush x:Key="BrushLibre" Color="#009E0F"/>
+    <SolidColorBrush x:Key="BrushOcupado" Color="#7A7F87"/>
+    <SolidColorBrush x:Key="BrushReparacion" Color="#E07B00"/>
+    <SolidColorBrush x:Key="BrushAdvertencia" Color="#F2C200"/>
+    <SolidColorBrush x:Key="BrushError" Color="#CF2A27"/>
+    <SolidColorBrush x:Key="BrushInformacion" Color="#CFE6F5"/>
+    <SolidColorBrush x:Key="BrushFondoVentana" Color="#FFFFFF"/>
+    <SolidColorBrush x:Key="BrushSuperficie" Color="#FFFFFF"/>
+    <SolidColorBrush x:Key="BrushFondoMenu" Color="#EEEEEE"/>
+    <SolidColorBrush x:Key="BrushTexto" Color="#000000"/>
+    <SolidColorBrush x:Key="BrushTextoMedio" Color="#444444"/>
+    <SolidColorBrush x:Key="BrushTextoSecundario" Color="#555555"/>
+    <SolidColorBrush x:Key="BrushTextoTenue" Color="#808080"/>
+    <SolidColorBrush x:Key="BrushTextoSobreOscuro" Color="#FFFFFF"/>
+    <SolidColorBrush x:Key="BrushCampoEnfocado" Color="#FFD8F4FD"/>
+    <SolidColorBrush x:Key="BrushMenuHover" Color="#DCE6F2"/>
+    <SolidColorBrush x:Key="BrushFilaAlterna" Color="#F4F6F9"/>
+    <SolidColorBrush x:Key="BrushLineaTabla" Color="#E0E0E0"/>
+    <!-- Fondo de icono informativo: igual en los dos temas, lleva el icono oscuro encima -->
+    <SolidColorBrush x:Key="BrushIconoInformativo" Color="#CFE6F5"/>
+    <SolidColorBrush x:Key="BrushBoton" Color="#DDDDDD"/>
+    <SolidColorBrush x:Key="BrushBorde" Color="#707070"/>
+    <SolidColorBrush x:Key="BrushEnlace" Color="#0066CC"/>
+    <SolidColorBrush x:Key="BrushCampo" Color="#FFFFFF"/>
+</ResourceDictionary>
