@@ -33,6 +33,12 @@ namespace CampingSierraVerde.Modelo
             get { return Tipo + " " + Codigo; }
         }
 
+        /// <summary>Categoría sin repetir el tipo: «4 plazas» en vez de «Bungalow 4 plazas».</summary>
+        public string CategoriaCorta
+        {
+            get { return (Categoria ?? "").Replace("Bungalow ", ""); }
+        }
+
         public string EstadoTexto
         {
             get { return Estado.ATexto(); }

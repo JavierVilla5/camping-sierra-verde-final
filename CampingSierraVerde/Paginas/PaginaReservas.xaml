@@ -76,9 +76,9 @@
         </Grid>
 
         <StackPanel Grid.Row="1" Orientation="Horizontal">
-            <RadioButton x:Name="rbListado" Style="{StaticResource Vista}" GroupName="vista" IsChecked="True"
+            <RadioButton x:Name="rbListado" Style="{StaticResource Vista}" GroupName="vistaReservas" IsChecked="True"
                          Content="Listado" ToolTip="Calendario y listado de reservas" Checked="Vista_Cambiada"/>
-            <RadioButton x:Name="rbPlanning" Style="{StaticResource Vista}" GroupName="vista"
+            <RadioButton x:Name="rbPlanning" Style="{StaticResource Vista}" GroupName="vistaReservas"
                          Content="Planning" ToolTip="Ocupación de cada alojamiento durante una semana" Checked="Vista_Cambiada"/>
         </StackPanel>
 

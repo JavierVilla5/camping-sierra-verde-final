@@ -476,7 +476,7 @@ namespace CampingSierraVerde.Paginas
 
             m.Nombre = txtNombre.Text.Trim();
             m.Apellidos = txtApellidos.Text.Trim();
-            m.Telefonos = Separar(txtTelefonos.Text);
+            m.Telefonos = Separar(txtTelefonos.Text).Select(DatosCamping.FormatearTelefono).ToList();
             m.Correos = Separar(txtCorreos.Text);
             m.Formacion = cbFormacion.Text.Trim();
             m.Idiomas = casillasIdiomas.Where(c => c.IsChecked == true).Select(c => (string)c.Tag).ToList();

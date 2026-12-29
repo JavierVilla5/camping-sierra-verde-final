@@ -3,7 +3,7 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
 
     <!--
-        Logotipo provisional: una tienda de campana dibujada con dos triangulos.
+        Logotipo: una tienda de campana dibujada con dos triangulos.
         Se reutiliza en el login y en la cabecera. El color de la tienda es el Foreground
         del control y el del interior (la puerta) es su Background:
             <controles:LogoCamping Foreground="..." Background="..."/>

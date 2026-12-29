@@ -138,5 +138,14 @@ namespace CampingSierraVerde.Modelo
                 string.CompareOrdinal(inicio, a.HoraFin) < 0 &&
                 string.CompareOrdinal(a.HoraInicio, fin) < 0);
         }
+
+        /// <summary>Teléfono de 9 cifras en grupos de tres («612 345 678»); otros se dejan como están.</summary>
+        public static string FormatearTelefono(string telefono)
+        {
+            string cifras = telefono.Replace(" ", "");
+            return cifras.Length == 9
+                ? cifras.Substring(0, 3) + " " + cifras.Substring(3, 3) + " " + cifras.Substring(6)
+                : telefono.Trim();
+        }
     }
 }

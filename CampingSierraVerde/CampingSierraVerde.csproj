@@ -8,6 +8,7 @@
     <OutputType>WinExe</OutputType>
     <RootNamespace>CampingSierraVerde</RootNamespace>
     <AssemblyName>CampingSierraVerde</AssemblyName>
+    <ApplicationIcon>Imagenes\icono.ico</ApplicationIcon>
     <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <ProjectTypeGuids>{60dc8134-eba5-43b8-bcc9-bb4bc16c2548};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
@@ -277,6 +278,7 @@
     <Resource Include="Imagenes\bungalow3.png" />
     <Resource Include="Imagenes\check.png" />
     <Resource Include="Imagenes\cross.png" />
+    <Resource Include="Imagenes\icono.ico" />
     <Resource Include="Imagenes\monitor1.png" />
     <Resource Include="Imagenes\monitor2.png" />
     <Resource Include="Imagenes\monitor3.png" />

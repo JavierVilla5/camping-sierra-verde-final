@@ -113,8 +113,13 @@
                     <DataGridTemplateColumn Header="" Width="44" CanUserSort="False">
                         <DataGridTemplateColumn.CellTemplate>
                             <DataTemplate>
-                                <Image Source="{Binding Foto}" Width="32" Height="32" Margin="2"
-                                       Stretch="UniformToFill"/>
+                                <Grid Width="32" Height="32" Margin="2">
+                                    <!-- Silueta que se ve cuando el monitor no tiene foto -->
+                                    <TextBlock Text="&#xE77B;" FontFamily="Segoe MDL2 Assets" FontSize="20"
+                                               HorizontalAlignment="Center" VerticalAlignment="Center"
+                                               Foreground="{DynamicResource BrushTextoSecundario}"/>
+                                    <Image Source="{Binding Foto}" Stretch="UniformToFill"/>
+                                </Grid>
                             </DataTemplate>
                         </DataGridTemplateColumn.CellTemplate>
                     </DataGridTemplateColumn>

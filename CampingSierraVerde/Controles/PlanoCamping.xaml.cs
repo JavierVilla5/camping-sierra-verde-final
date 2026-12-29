@@ -248,8 +248,12 @@ namespace CampingSierraVerde.Controles
 
             bool hoy = Fecha == datos.Hoy.Date;
             // «Bungalow B2 · 4 plazas», sin repetir la palabra de la categoría
-            lblNombre.Text = elegido.Nombre + " · " + elegido.Categoria.Replace("Bungalow ", "");
+            lblNombre.Text = elegido.Nombre + " · " + elegido.CategoriaCorta;
             lblEstadoDia.Text = Ocupacion(elegido) + (hoy ? " hoy" : " el " + Fecha.ToString("dd/MM"));
+            // Hoy se ve el estado real: si todavía no han llegado los clientes, se avisa
+            Reserva llegada = hoy && elegido.Estado != EstadoAlojamiento.Ocupado ? ReservaDe(elegido) : null;
+            if (llegada != null && llegada.Estado != EstadoReserva.EnCurso)
+                lblEstadoDia.Text += " · llegada a las " + llegada.HoraLlegada + " (" + llegada.Titular + ")";
 
             var bungalow = elegido as Bungalow;
             bool hayFoto = bungalow != null && bungalow.Fotos.Count > 0;

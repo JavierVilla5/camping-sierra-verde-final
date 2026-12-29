@@ -111,7 +111,8 @@ namespace CampingSierraVerde.Ventanas
             dpEntrada.DisplayDateStart = datos.Hoy;
             dpSalida.DisplayDateStart = datos.Hoy.AddDays(1);
             dpEntrada.SelectedDate = entrada;
-            dpSalida.SelectedDate = entrada.AddDays(1);
+            // Se propone la estancia mínima del alojamiento para no empezar con un error
+            dpSalida.SelectedDate = entrada.AddDays(preseleccionado == null ? 1 : Math.Max(1, preseleccionado.EstanciaMinima));
             SeleccionarHora(cbHoraLlegada, "16:00");
             SeleccionarHora(cbHoraSalida, "12:00");
             numOcupantes.Valor = 2;
@@ -460,7 +461,8 @@ namespace CampingSierraVerde.Ventanas
             r.HoraSalida = (string)cbHoraSalida.SelectedItem;
             r.Ocupantes = numOcupantes.Valor;
             r.Titular = txtTitular.Text.Trim();
-            r.Telefonos = string.Join("; ", new[] { txtTelefono.Text.Trim(), txtTelefono2.Text.Trim() }.Where(t => t.Length > 0));
+            r.Telefonos = string.Join("; ", new[] { txtTelefono.Text, txtTelefono2.Text }
+                .Select(DatosCamping.FormatearTelefono).Where(t => t.Length > 0));
             r.Email = txtEmail.Text.Trim();
 
             var solicitudes = new List<string>();

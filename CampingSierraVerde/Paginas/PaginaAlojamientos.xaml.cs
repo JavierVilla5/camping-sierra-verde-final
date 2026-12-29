@@ -19,7 +19,7 @@ namespace CampingSierraVerde.Paginas
     {
         public Alojamiento Alojamiento { get; set; }
         public string Codigo { get { return Alojamiento.Codigo; } }
-        public string Categoria { get { return Alojamiento.Categoria; } }
+        public string Categoria { get { return Alojamiento.CategoriaCorta; } }
         public int Capacidad { get { return Alojamiento.CapacidadMaxima; } }
         public int Tamanio { get { return Alojamiento.Tamanio; } }
         public EstadoAlojamiento Estado { get { return Alojamiento.Estado; } }

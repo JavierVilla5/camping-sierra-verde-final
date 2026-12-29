@@ -75,6 +75,12 @@ namespace CampingSierraVerde.Paginas
             r.Alojamiento.Estado = ventana.HayDesperfectos
                 ? EstadoAlojamiento.EnReparacion : EstadoAlojamiento.PendienteLimpieza;
             r.RegistroSalida = ventana.Registro;
+            if (ventana.HayDesperfectos)
+            {
+                // Queda en la ficha del alojamiento: así se ve qué hay que reparar en el aviso de Inicio
+                string notas = (r.Alojamiento.Observaciones ?? "").Trim();
+                r.Alojamiento.Observaciones = (notas.Length > 0 ? notas + "; " : "") + ventana.Desperfectos;
+            }
             if (anticipada)
             {
                 // Las noches que no se usan vuelven a estar libres; la fecha prevista queda anotada

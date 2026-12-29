@@ -158,7 +158,7 @@ namespace CampingSierraVerde.Paginas
                 {
                     Icono = "", Fondo = naranja, ColorIcono = blanco,
                     Titulo = a.Nombre + " en reparación",
-                    Detalle = string.IsNullOrWhiteSpace(a.Observaciones) ? "No se puede reservar hasta que se repare" : a.Observaciones,
+                    Detalle = string.IsNullOrWhiteSpace(a.Observaciones) ? "Pendiente de reparar" : a.Observaciones,
                     Ayuda = "Alojamiento fuera de servicio"
                 });
             }

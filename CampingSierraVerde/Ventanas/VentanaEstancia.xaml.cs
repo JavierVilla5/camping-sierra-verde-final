@@ -24,6 +24,12 @@ namespace CampingSierraVerde.Ventanas
         /// <summary>Texto que queda anotado en la reserva.</summary>
         public string Registro { get; private set; }
 
+        /// <summary>Desperfectos anotados en la salida (vacío si no hay).</summary>
+        public string Desperfectos
+        {
+            get { return HayDesperfectos ? txtObservaciones.Text.Trim() : ""; }
+        }
+
         private VentanaEstancia(Reserva r, DatosCamping datos, bool salida, IList<string> avisos)
         {
             InitializeComponent();

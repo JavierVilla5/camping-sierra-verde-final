@@ -48,11 +48,11 @@
         </Grid.RowDefinitions>
 
         <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,4">
-            <RadioButton x:Name="rbVistaPlano" Style="{StaticResource OpcionTipo}" GroupName="vista"
+            <RadioButton x:Name="rbVistaPlano" Style="{StaticResource OpcionTipo}" GroupName="vistaAlojamientos"
                          Content="Plano" ToolTip="Plano del camping con la ocupación" Checked="Vista_Cambiada"/>
-            <RadioButton x:Name="rbVistaListado" Style="{StaticResource OpcionTipo}" GroupName="vista" IsChecked="True"
+            <RadioButton x:Name="rbVistaListado" Style="{StaticResource OpcionTipo}" GroupName="vistaAlojamientos" IsChecked="True"
                          Content="Listado" ToolTip="Parcelas y bungalows con su ficha" Checked="Vista_Cambiada"/>
-            <RadioButton x:Name="rbVistaTarifas" Style="{StaticResource OpcionTipo}" GroupName="vista"
+            <RadioButton x:Name="rbVistaTarifas" Style="{StaticResource OpcionTipo}" GroupName="vistaAlojamientos"
                          Content="Tarifas" ToolTip="Precios por categoría y temporada" Checked="Vista_Cambiada"/>
         </StackPanel>
 
@@ -151,14 +151,14 @@
                       ToolTip="Selecciona un alojamiento para ver su ficha; doble clic para editarlo"
                       SelectionChanged="dgAlojamientos_SelectionChanged" MouseDoubleClick="dgAlojamientos_MouseDoubleClick">
                 <DataGrid.Columns>
-                    <DataGridTextColumn Header="Código" Binding="{Binding Codigo}" Width="50" ElementStyle="{StaticResource CeldaCentrada}"/>
+                    <DataGridTextColumn Header="Código" Binding="{Binding Codigo}" Width="54" ElementStyle="{StaticResource CeldaCentrada}"/>
                     <DataGridTextColumn Header="Categoría" Binding="{Binding Categoria}" Width="*" ElementStyle="{StaticResource CeldaCentrada}"/>
-                    <DataGridTextColumn Header="Cap." Binding="{Binding Capacidad}" Width="38" ElementStyle="{StaticResource CeldaCentrada}"/>
-                    <DataGridTextColumn Header="m²" Binding="{Binding Tamanio}" Width="38" ElementStyle="{StaticResource CeldaCentrada}"/>
-                    <DataGridTextColumn Header="€/noche" Binding="{Binding PrecioTexto}" Width="58" SortMemberPath="Precio"
+                    <DataGridTextColumn Header="Cap." Binding="{Binding Capacidad}" Width="34" ElementStyle="{StaticResource CeldaCentrada}"/>
+                    <DataGridTextColumn Header="m²" Binding="{Binding Tamanio}" Width="34" ElementStyle="{StaticResource CeldaCentrada}"/>
+                    <DataGridTextColumn Header="€/noche" Binding="{Binding PrecioTexto}" Width="56" SortMemberPath="Precio"
                                         ElementStyle="{StaticResource CeldaCentrada}"/>
                     <!-- Estado: color + icono + texto (RNF-05), con el código de colores de Estilos.xaml -->
-                    <DataGridTemplateColumn Header="Estado" Width="156" SortMemberPath="EstadoTexto">
+                    <DataGridTemplateColumn Header="Estado" Width="150" SortMemberPath="EstadoTexto">
                         <DataGridTemplateColumn.CellTemplate>
                             <DataTemplate>
                                 <Border x:Name="fondo" CornerRadius="3" Padding="6,2" Margin="2" HorizontalAlignment="Left"
