@@ -234,10 +234,10 @@ namespace CampingSierraVerde.Paginas
 
             var avisos = new List<string>();
             if (faltan)
-                avisos.Add("Faltan " + (minimo - inscritos) + (minimo - inscritos == 1 ? " inscrito" : " inscritos") +
+                avisos.Add((minimo - inscritos == 1 ? "Falta 1 inscrito" : "Faltan " + (minimo - inscritos) + " inscritos") +
                            " para llegar al cupo mínimo (" + minimo + "). Si no se alcanza, valora aplazar la actividad o unir grupos.");
             if (modo == Modo.Alta)
-                avisos.Add("La actividad empieza sin inscritos; las inscripciones se registran después.");
+                avisos.Add("Toda actividad nueva empieza sin inscritos.");
             else if (modo == Modo.Edicion)
                 avisos.Add("Si el cupo máximo es menor que los inscritos (" + inscritos + "), no se podrá guardar.");
 

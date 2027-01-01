@@ -155,7 +155,7 @@ namespace CampingSierraVerde.Controles
             switch (estado)
             {
                 case EstadoAlojamiento.Ocupado: icono = "\uE77B"; fondo = "BrushOcupado"; break;
-                case EstadoAlojamiento.EnReparacion: icono = "\uE713"; fondo = "BrushReparacion"; texto = Brushes.Black; break;
+                case EstadoAlojamiento.EnReparacion: icono = "\uE90F"; fondo = "BrushReparacion"; texto = Brushes.Black; break;
                 case EstadoAlojamiento.PendienteLimpieza: icono = "\uE823"; fondo = "BrushAdvertencia"; texto = Brushes.Black; break;
                 default: icono = "\uE73E"; fondo = "BrushPrincipal"; break;
             }

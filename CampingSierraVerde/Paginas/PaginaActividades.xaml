@@ -117,8 +117,8 @@
                                             ToolTip="No alcanza el cupo mínimo">
                                         <StackPanel Orientation="Horizontal">
                                             <TextBlock Text="&#xE7BA;" FontFamily="Segoe MDL2 Assets" FontSize="11"
-                                                       VerticalAlignment="Center" Margin="0,0,4,0"/>
-                                            <TextBlock Text="mín." FontSize="11" VerticalAlignment="Center"/>
+                                                       Foreground="Black" VerticalAlignment="Center" Margin="0,0,4,0"/>
+                                            <TextBlock Text="mín." FontSize="11" Foreground="Black" VerticalAlignment="Center"/>
                                         </StackPanel>
                                     </Border>
                                 </StackPanel>
@@ -326,8 +326,8 @@
                                     <ColumnDefinition Width="*"/>
                                 </Grid.ColumnDefinitions>
                                 <TextBlock Text="&#xE7BA;" FontFamily="Segoe MDL2 Assets" FontSize="16"
-                                           VerticalAlignment="Top" Margin="0,1,8,0"/>
-                                <TextBlock x:Name="lblAviso" Grid.Column="1" TextWrapping="Wrap"/>
+                                           Foreground="Black" VerticalAlignment="Top" Margin="0,1,8,0"/>
+                                <TextBlock x:Name="lblAviso" Grid.Column="1" Foreground="Black" TextWrapping="Wrap"/>
                             </Grid>
                         </Border>
                     </StackPanel>
